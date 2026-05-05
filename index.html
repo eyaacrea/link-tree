@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>eyacrea · link tree</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<div class="link-container">
+    
+    <!-- PROFILE SECTION -->
+    <div class="profile-wrapper">
+        <div class="profile-bg-blur"></div>
+        <div class="profile-content">
+            <img class="avatar" src="assets/pfp/1.jpg" alt="_eyacrea_">
+            <div class="brand-name">_aya hachani_</div>
+            <div class="tagline">soulful branding · aesthetic identity</div>
+            <div class="specialty">✦ branding & packaging for female entrepreneurs ✦</div>
+        </div>
+    </div>
+
+    <!-- NAVIGATION BUTTONS -->
+    <div class="nav-buttons">
+        <button class="nav-btn active" id="btnLinks"> Links</button>
+        <button class="nav-btn" id="btnDesigns"> Featured Logos</button>
+    </div>
+
+    <!-- LINKS SECTION -->
+    <div id="linksSection" class="content-section active-section">
+        <div class="links-section">
+            <a href="https://www.instagram.com/_eyacrea_" class="link-card" target="_blank">
+                <div class="link-left"><i class="fab fa-instagram"></i><span>Instagram</span></div>
+                <i class="fas fa-arrow-right link-arrow"></i>
+            </a>
+            <a href="https://www.tiktok.com/@_eyacrea_" class="link-card" target="_blank">
+                <div class="link-left"><i class="fab fa-tiktok"></i><span>TikTok</span></div>
+                <i class="fas fa-arrow-right link-arrow"></i>
+            </a>
+            <a href="https://www.threads.com/@_eyacrea_" class="link-card" target="_blank">
+                <div class="link-left"><i class="fab fa-threads"></i><span>Threads</span></div>
+                <i class="fas fa-arrow-right link-arrow"></i>
+            </a>
+            <a href="https://my-canva-portfolio-com.my.canva.site/ayahachani/" class="link-card portfolio-card" target="_blank">
+                <div class="link-left"><i class="fas fa-briefcase"></i><span>Portfolio</span></div>
+                <i class="fas fa-arrow-right link-arrow"></i>
+            </a>
+            <a href="https://api.whatsapp.com/send/?phone=21629145988" class="link-card" target="_blank">
+                <div class="link-left"><i class="fab fa-whatsapp"></i><span>WhatsApp</span></div>
+                <i class="fas fa-arrow-right link-arrow"></i>
+            </a>
+        </div>
+
+        <!-- VIDEO SECTION: GIF previews instead of embeds -->
+        <div class="video-stack">
+            <div class="section-header"><span> featured reels & videos </span></div>
+            
+            <!-- TikTok GIF preview (576x1024) -->
+            <div class="video-card-solo">
+                <div class="video-label"><i class="fab fa-tiktok"></i> TikTok · packaging story</div>
+                <a href="https://www.tiktok.com/@_eyacrea_/video/7509570930604084502" target="_blank" class="gif-link">
+                    <div class="gif-preview">
+                        <img src="assets/vid/tik.gif" alt="TikTok preview" class="social-gif">
+                        <div class="gif-overlay">
+                            <i class="fab fa-tiktok"></i>
+                            <span>Watch on TikTok</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="video-caption">
+                    <a href="https://www.tiktok.com/@_eyacrea_" target="_blank">Follow on TikTok </a>
+                </div>
+            </div>
+            
+            <div class="video-card-solo">
+                <div class="video-label"><i class="fab fa-instagram"></i> Instagram Reel · branding process</div>
+                <a href="https://www.instagram.com/reel/DVs36vWk1CL/" target="_blank" class="gif-link">
+                    <div class="gif-preview">
+                        <img src="assets/vid/insta.gif" alt="Instagram preview" class="social-gif">
+                        <div class="gif-overlay">
+                            <i class="fab fa-instagram"></i>
+                            <span>Watch on Instagram</span>
+                        </div>
+                    </div>
+                </a>
+                <div class="video-caption">
+                    <a href="https://www.instagram.com/reel/DVs36vWk1CL/" target="_blank">Watch full reel </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DESIGNS SECTION: bigger grid + credit line -->
+    <div id="designsSection" class="content-section">
+        <div class="logo-gallery-section">
+            <div class="section-header"><span>✧ my designs · brand identity gallery ✧</span></div>
+            <div class="logo-grid" id="logoGrid">
+                <div class="logo-card"><img src="assets/images/logo/awj.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/baya.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/ch.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/gg.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/makam.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/natchmi.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/ra.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/sa.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/ss.png" alt=""></div>
+                <div class="logo-card"><img src="assets/images/logo/sug8.png" alt=""></div>
+            </div>
+            <!-- design credit line -->
+            <div class="design-credit">
+                 Every logo here is built with purpose, combining strong concepts and clean execution to create identities that people recognize and remember.
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-note">
+        © _eyacrea_ — branding & packaging studio
+    </div>
+</div>
+
+<!-- LIGHTBOX MODAL -->
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-content" id="lightboxImg">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+</body>
+</html>
